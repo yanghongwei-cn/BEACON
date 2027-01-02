@@ -1,0 +1,36 @@
+# BEACON dependencies
+# Python 3.9 was used for all results reported in the manuscript.
+#
+# Pinned (==): versions used for the surrogate modelling, SHAP/PDP analysis and
+# substructure decoding reported in the manuscript (Methods).
+# Lower bounds (>=): supporting packages whose exact versions do not affect the
+# reported numerical results.
+
+# --- Surrogate modelling and interpretation (pinned, as in the manuscript) ---
+scikit-learn==1.6.1
+xgboost==2.1.4
+shap==0.49.1          # used offline to compute the SHAP importance files (data/*_feature_importance.csv)
+rdkit==2025.9.1       # PyPI version string of RDKit 2025.09.1
+
+# --- Core scientific stack ---
+numpy>=1.20.0
+pandas>=1.3.0
+scipy>=1.7.0
+matplotlib>=3.4.0
+joblib>=1.0.0
+openpyxl>=3.0.0
+pillow>=9.0.0
+
+# --- LLM access (OpenAI-compatible gateway and Google GenAI client) ---
+openai>=1.0.0
+google-genai>=1.0.0
+python-dotenv>=0.19.0
+pyyaml>=5.4
+requests>=2.25.0
+
+# --- Utilities ---
+tqdm>=4.60.0
+
+# --- Optional: SVG -> PNG conversion for the Summary module (Cairo may be needed) ---
+# svglib>=1.5.0
+# reportlab>=3.6.0

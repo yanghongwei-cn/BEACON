@@ -1,0 +1,22 @@
+﻿# API credentials
+.env
+*.env
+config/secrets.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large database
+data/CID-SMILES*
+
+# Runtime outputs
+*.log
+outputs/
+results/
+
+# IDE
+.vscode/
+.idea/
